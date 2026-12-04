@@ -104,7 +104,7 @@ if (LIVE_PROVIDER_ENABLED) {
   process.exit(78);
 }
 const server = app.listen(PORT, () => {
-  console.log(`Belle V4.1 deployment candidate listening on port ${PORT}`);
+  console.log(`Belle V4.2 runtime integrity candidate listening on port ${PORT}`);
 });
 function gracefulShutdown(signal) {
   if (shuttingDown) return;
