@@ -1,295 +1,152 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <title>Belle Dynasty Command Center</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Belle Dynasty AI Switchboard</title>
+  <link rel="stylesheet" href="styles.css">
 </head>
-
-<body class="deck-body">
-
-  <header class="deck-header">
-    <div class="deck-title">
-      <span class="deck-logo">🛡️</span>
-      <h1>Belle Dynasty Command Center</h1>
-      <p class="deck-subtitle">Central Operations Console</p>
-    </div>
-
-    <nav class="deck-nav">
-  <a href="#" class="nav-link active" data-panel="operations">Operations</a>
-  <a href="#" class="nav-link" data-panel="intel">Intel</a>
-  <a href="#" class="nav-link" data-panel="systems">Systems</a>
-  <a href="#" class="nav-link" data-panel="comms">Comms</a>
-  <a href="#" class="nav-link" data-panel="alerts">Alerts</a>
-  <a href="#" class="nav-link" data-panel="switchboard">Switchboard</a>
-</nav>
+<body>
+<header class="topbar">
+  <div><strong>BELLE DYNASTY</strong><span> AI AUTOMATED SWITCHBOARD</span></div>
+  <div class="status"><i></i> SIMULATION ONLINE</div>
 </header>
-
-  <main class="deck-main">
-
-    <!-- OPERATIONS PANEL -->
-    <section class="panel" id="operations" data-active="true">
-      <div class="panel-header">
-        <span class="panel-title">Operations Module</span>
-        <span class="panel-tag">LIVE</span>
-      </div>
-
-      <div class="module-grid">
-        <div class="module-card">
-          <span class="module-title">Field Ops</span>
-          <span class="module-meta">Deployment Status</span>
-        </div>
-
-        <div class="module-card">
-          <span class="module-title">HQ Ops</span>
-          <span class="module-meta">Internal Systems</span>
-        </div>
-      </div>
-
-      <div class="command-row">
-        <button class="command-button primary">Activate Ops</button>
-        <button class="command-button">Diagnostics</button>
-      </div>
-    </section>
-
-    <!-- INTEL PANEL -->
-    <section class="panel" id="intel">
-      <div class="panel-header">
-        <span class="panel-title">Intel Module</span>
-        <span class="panel-tag">STANDBY</span>
-      </div>
-
-      <div class="module-grid">
-        <div class="module-card">
-          <span class="module-title">Recon</span>
-          <span class="module-meta">Field Data</span>
-        </div>
-
-        <div class="module-card">
-          <span class="module-title">Analysis</span>
-          <span class="module-meta">Processing</span>
-        </div>
-      </div>
-
-      <div class="command-row">
-        <button class="command-button primary">Sync Intel</button>
-        <button class="command-button">Refresh</button>
-      </div>
-    </section>
-
-    <!-- SYSTEMS PANEL -->
-    <section class="panel" id="systems">
-      <div class="panel-header">
-        <span class="panel-title">Systems Module</span>
-        <span class="panel-tag">ONLINE</span>
-      </div>
-
-      <div class="module-grid">
-        <div class="module-card">
-          <span class="module-title">Power Grid</span>
-          <span class="module-meta">Stable</span>
-        </div>
-
-        <div class="module-card">
-          <span class="module-title">Core Loop</span>
-          <span class="module-meta">Nominal</span>
-        </div>
-      </div>
-
-      <div class="command-row">
-        <button class="command-button primary">Reboot Systems</button>
-        <button class="command-button">Check Logs</button>
-      </div>
-    </section>
-
-    <!-- COMMS PANEL -->
-    <section class="panel" id="comms">
-      <div class="panel-header">
-        <span class="panel-title">Communications Module</span>
-        <span class="panel-tag">ACTIVE</span>
-      </div>
-
-      <div class="module-grid">
-        <div class="module-card">
-          <span class="module-title">Uplink</span>
-          <span class="module-meta">Connected</span>
-        </div>
-
-        <div class="module-card">
-          <span class="module-title">Downlink</span>
-          <span class="module-meta">Stable</span>
-        </div>
-      </div>
-
-      <div class="command-row">
-        <button class="command-button primary">Ping Network</button>
-        <button class="command-button">Trace Route</button>
-      </div>
-    </section>
-
-    <!-- ALERTS PANEL -->
-    <section class="panel" id="alerts">
-      <div class="panel-header">
-        <span class="panel-title">Alerts Module</span>
-        <span class="panel-tag">MONITORING</span>
-      </div>
-
-      <div class="module-grid">
-        <div class="module-card">
-          <span class="module-title">System Alerts</span>
-          <span class="module-meta">0 Active</span>
-        </div>
-
-        <div class="module-card">
-          <span class="module-title">Security Alerts</span>
-          <span class="module-meta">0 Active</span>
-        </div>
-      </div>
-
-      <div class="command-row">
-        <button class="command-button primary">Run Sweep</button>
-        <button class="command-button">Clear Alerts</button>
-      </div>
-    </section>
-
-  </main>
-
-  <script src="app.js"></script>
-</body>
-</html>
-<!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <title>Master Command Deck</title>
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <link rel="stylesheet" href="style.css" />
-</head>
-
-<body class="deck-body">
-  <!-- Header -->
-  <header class="deck-header">
-    <div class="deck-title">
-      <span class="deck-logo">🛡️</span>
-      <h1>Master Command Deck</h1>
-      <p class="deck-subtitle">Central Operations Console</p>
+<main>
+  <section class="hero">
+    <div class="seal">FA<br><small>COPILOT</small></div>
+    <div>
+      <p class="eyebrow">BDMSR ROUTING CONSOLE</p>
+      <h1>Customer Care Command Bridge</h1>
+      <p class="sub">Identify the caller's need, route the case, resolve fairly, and escalate only when required.</p>
     </div>
+  </section>
 
-    <nav class="deck-nav">
-      <a href="master_command_deck.html" class="nav-link active">Home Deck</a>
-      <a href="switchboard.html" class="nav-link">Switchboard</a>
-      <a href="job_seeker.html" class="nav-link">Job Seeker Console</a>
-    </nav>
-  </header>
-
-  <!-- Main Layout -->
-  <main class="deck-main">
-    <!-- Left Panel -->
-    <section class="panel panel-status">
-      <h2>System Status</h2>
-
-      <div class="status-grid">
-        <div class="status-card">
-          <h3>Deployment</h3>
-          <p class="status-label">Netlify Status:</p>
-          <p class="status-value status-ok">READY</p>
-        </div>
-
-        <div class="status-card">
-          <h3>Simulation Engine</h3>
-          <p class="status-label">Mode:</p>
-          <p class="status-value status-warn">STANDBY</p>
-        </div>
-
-        <div class="status-card">
-          <h3>Dark Ops</h3>
-          <p class="status-label">Visibility:</p>
-          <p class="status-value status-stealth">STEALTH</p>
-        </div>
+  <section class="call-session card">
+    <div class="split"><h2>Incoming Call Session</h2><span id="callSessionState" class="call-state idle">Idle</span></div>
+    <div class="call-session-grid">
+      <label>Simulated caller name<input id="sessionCaller" placeholder="Caller name"></label>
+      <label>Simulated caller number<input id="sessionPhone" placeholder="Phone number"></label>
+    </div>
+    <div class="actions call-actions">
+      <button id="simulateIncoming" type="button">Simulate Incoming Call</button>
+      <button id="answerCall" type="button" class="primary" disabled>Answer Call</button>
+      <button id="endCall" type="button" class="danger" disabled>End Call</button>
+    </div>
+    <div id="callSessionMessage" class="call-session-message">No active call session.</div>
+  </section>
+  <section class="voice-bridge card">
+    <div class="split"><h2>Voice Bridge Readiness</h2><span id="voiceBridgeState" class="bridge-state offline">Adapter Offline</span></div>
+    <p class="bridge-note">Local adapter simulation only. No carrier credentials, microphone, live audio, or external AI service.</p>
+    <div class="bridge-grid">
+      <label>Provider event<select id="providerEvent"><option>Incoming call webhook</option><option>Audio stream connected</option><option>Speech transcript received</option><option>Avatar response ready</option><option>Call ended</option></select></label>
+      <label>Session ID<input id="bridgeSessionId" placeholder="Example: SIM-1001"></label>
+    </div>
+    <label>Speech-to-text transcript<textarea id="bridgeTranscript" rows="3" placeholder="Simulated text produced by a future speech-to-text service"></textarea></label>
+    <label>Avatar response<textarea id="bridgeResponse" rows="2" placeholder="Simulated response returned to a future voice provider"></textarea></label>
+    <div class="actions bridge-actions">
+      <button id="startBridge" type="button">Start Adapter Test</button>
+      <button id="processBridge" type="button" class="primary" disabled>Process Event</button>
+      <button id="stopBridge" type="button" class="danger" disabled>Stop Adapter Test</button>
+    </div>
+    <div class="bridge-checks">
+      <div><b>Provider boundary</b><span id="checkProvider">Not tested</span></div>
+      <div><b>Speech-to-text handoff</b><span id="checkStt">Not tested</span></div>
+      <div><b>Receptionist handoff</b><span id="checkReception">Not tested</span></div>
+      <div><b>Avatar-response handoff</b><span id="checkAvatar">Not tested</span></div>
+      <div><b>Credential isolation</b><span class="pass">Front-end credentials prohibited</span></div>
+    </div>
+    <div id="bridgeLog" class="bridge-log">No adapter events processed.</div>
+  </section>
+  <section class="secure-provider card">
+    <div class="split"><h2>Secure Provider Integration Candidate</h2><span id="secureBackendState" class="bridge-state offline">Backend Not Verified</span></div>
+    <p class="bridge-note">Credentials stay on the backend. The browser only checks a non-secret health endpoint.</p>
+    <label>Backend base URL<input id="backendBaseUrl" placeholder="Example: https://voice.example.com"></label>
+    <div class="actions"><button id="verifyBackend" type="button">Verify Backend Boundary</button></div>
+    <div class="bridge-checks">
+      <div><b>HTTPS required</b><span id="secureHttps">Not verified</span></div>
+      <div><b>Webhook signature validation</b><span id="secureSignature">Backend enforced</span></div>
+      <div><b>Secrets in browser</b><span class="pass">Prohibited</span></div>
+      <div><b>Live calls enabled</b><span>Disabled in V4.1</span></div>
+    </div>
+    <div id="secureBackendMessage" class="bridge-log">No backend verification attempted.</div>
+  </section>
+  <section class="grid">
+    <article class="card intake">
+      <h2>Receptionist Intake</h2>
+      <div class="receptionist-box"><strong>Receptionist:</strong> Welcome to Belle Dynasty. Tell me how I can help today.<div class="receptionist-actions"><button id="startReceptionBtn" type="button">Start Receptionist</button><span id="receptionStatus">Ready for simulated conversation</span></div></div>
+      <div id="receptionPrompt" class="reception-prompt">Receptionist: Please tell me how I can help.</div><label>Caller says<textarea id="plainRequest" rows="3" placeholder="Example: I bought an e-bike battery and need help with my order."></textarea></label><div class="actions"><button id="interpretBtn" type="button">Interpret Request</button><span id="interpretStatus" class="interpret-status">Waiting for caller request</span></div><div id="confirmationBox" class="confirmation-box" hidden><strong>Receptionist confirmation</strong><p id="confirmationText"></p><div class="actions"><button id="confirmYes" type="button" class="primary">Yes, that is correct</button><button id="confirmNo" type="button">No, clarify</button></div><span id="confirmationStatus" class="interpret-status">Confirmation required before routing.</span></div><label>Caller name<input id="caller" placeholder="Caller name"></label>
+      <label>Callback number<input id="phone" placeholder="Phone number"></label>
+      <label>Caller request
+        <select id="intent">
+          <option value="">Choose request type</option>
+          <option value="order">Order, delivery, or product question</option>
+          <option value="return">Return, refund, or damaged product</option>
+          <option value="beauty">LaDawnya's Beauty Supply</option>
+          <option value="mobility">Belle E-Mobility 365</option>
+          <option value="capital">Belle Capital Solutions</option>
+          <option value="staffing">Belle Staffing Services</option>
+          <option value="jobseeker">Belle Job Seeker Network</option>
+          <option value="voyages">Belle Voyages 365</option>
+          <option value="academy">Belle Academy</option>
+          <option value="business">Business, property, or partnership matter</option>
+          <option value="authorized">Authorized caller requesting Don</option>
+          <option value="other">Other or unclear</option>
+        </select>
+      </label>
+      <label>Brief notes<textarea id="notes" rows="4" placeholder="What does the caller need?"></textarea></label><div class="context-box"><strong>Call Context</strong><div id="contextTimeline" class="context-timeline">No conversation context recorded yet.</div></div>
+      <div class="actions">
+        <button id="routeBtn" class="primary" disabled>Run BDMSR Routing</button>
+        <button id="resetBtn">Reset</button>
       </div>
+    </article>
 
-      <h2>Live Telemetry</h2>
-      <div class="telemetry-grid">
-        <div class="telemetry-item">
-          <span class="telemetry-label">Command Uptime</span>
-          <span class="telemetry-value">00:00:00</span>
-        </div>
-        <div class="telemetry-item">
-          <span class="telemetry-label">Active Modules</span>
-          <span class="telemetry-value">3</span>
-        </div>
-        <div class="telemetry-item">
-          <span class="telemetry-label">Signal Integrity</span>
-          <span class="telemetry-value">100%</span>
-        </div>
+    <article class="card route">
+      <h2>Routing Decision</h2>
+      <div id="emptyState" class="empty">Awaiting incoming-call details.</div>
+      <div id="decision" hidden>
+        <div class="route-code" id="routeCode"></div>
+        <h3 id="destination"></h3>
+        <p id="instructions"></p>
+        <dl>
+          <div><dt>Priority</dt><dd id="priority"></dd></div>
+          <div><dt>Escalation</dt><dd id="escalation"></dd></div>
+          <div><dt>White Light Check</dt><dd id="whiteLight"></dd></div>
+        </dl>
+        <button id="saveBtn" class="primary">Save Case to Local Log</button>
       </div>
-    </section>
+    </article>
 
-    <!-- Right Panel -->
-    <section class="panel panel-controls">
-      <h2>Commander Controls</h2>
+    <article class="card queue">
+      <div class="split"><h2>Case Queue</h2><button id="clearBtn" class="small danger">Clear Log</button></div>
+      <div id="caseList" class="case-list"></div>
+    </article>
 
-      <div class="control-group">
-        <h3>Deck Navigation</h3>
-        <div class="button-row">
-          <button class="btn primary" onclick="goTo('switchboard.html')">Open Switchboard</button>
-          <button class="btn secondary" onclick="goTo('job_seeker.html')">Open Job Seeker Console</button>
-        </div>
-      </div>
-
-      <div class="control-group">
-        <h3>Simulation Engine</h3>
-        <p class="control-desc">Trigger a mock simulation event to test the Command Deck interface.</p>
-
-        <div class="button-row">
-          <button class="btn accent" onclick="triggerSimulation()">Run Simulation Pulse</button>
-          <button class="btn ghost" onclick="clearLog()">Clear Event Log</button>
-        </div>
-      </div>
-
-      <div class="control-group">
-        <h3>Event Log</h3>
-        <div id="event-log" class="event-log">
-          <p class="log-line log-system">[SYSTEM] Command Deck initialized. Awaiting orders, Commander.</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <!-- Footer -->
-  <footer class="deck-footer">
-    <p>Master Command Deck · Local Ops Console</p>
-  </footer>
-
-  <!-- Simulation Engine -->
-  <script src="simulation_engine.js"></script>
-
-  <script>
-    function goTo(path) {
-      window.location.href = path;
-    }
-
-    function triggerSimulation() {
-      const log = document.getElementById("event-log");
-      const line = document.createElement("p");
-      line.className = "log-line log-event";
-      const ts = new Date().toLocaleTimeString();
-      line.textContent = `[SIM] Pulse executed @ ${ts}`;
-      log.appendChild(line);
-      log.scrollTop = log.scrollHeight;
-    }
-
-    function clearLog() {
-      const log = document.getElementById("event-log");
-      log.innerHTML = "";
-      const base = document.createElement("p");
-      base.className = "log-line log-system";
-      base.textContent = "[SYSTEM] Log cleared. Standing by.";
-      log.appendChild(base);
-    }
-  <script src="app.js"></script>
+    <article class="card followup"><div class="split"><h2>Follow-Up Queue</h2><span id="followUpCount" class="followup-count">0 pending</span></div><div id="followUpList" class="case-list"></div></article><article class="card avatar-panel">
+      <div class="split"><h2>AI Avatar Executive Notifications</h2><span id="avatarNotificationCount" class="avatar-count">0 awaiting</span></div>
+      <div id="avatarNotificationList" class="case-list"></div>
+    </article>
+    <article class="card expected-callers">
+      <h2>Expected / Authorized Caller List</h2>
+      <label>Caller name<input id="expectedName" placeholder="Expected caller name"></label>
+      <label>Phone number<input id="expectedPhone" placeholder="Expected caller phone"></label>
+      <label>Purpose<input id="expectedPurpose" placeholder="Expected purpose"></label>
+      <button id="addExpectedCaller" class="primary" type="button">Add Expected Caller</button>
+      <div id="expectedCallerList" class="expected-list"></div>
+    </article>
+    <article class="card protocol">
+      <h2>Escalation Protocol</h2>
+      <ol>
+        <li>AI receptionist identifies the caller and request.</li>
+        <li>BDMSR routes the case to the correct Belle function.</li>
+        <li>Customer-service resolution is attempted first.</li>
+        <li>Refunds, returns, and supplier incidents are documented.</li>
+        <li>Don receives only authorized callers or unresolved executive matters.</li>
+      </ol>
+      <div class="notice"><strong>White Light:</strong> clarity, integrity, service, honesty, transparency, and purpose.</div>
+    </article>
+  </section>
+</main>
+<footer>Prototype V4.1 · Deployment-environment-candidate · No live telephone connection</footer>
+<script src="script.js"></script>
 </body>
 </html>
-
-
