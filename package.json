@@ -1,0 +1,21 @@
+{
+  "name": "belle-dynasty-voice-bridge-v4-1",
+  "version": "4.1.0",
+  "private": true,
+  "description": "Deployment environment candidate. Live provider remains disabled.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "check": "node --check server.js && node --check script.js",
+    "security-test": "node security-test.js",
+    "readiness-test": "node readiness-test.js",
+    "deployment-test": "node deployment-test.js"
+  },
+  "dependencies": {
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "express-rate-limit": "^7.5.0",
+    "helmet": "^8.0.0",
+    "twilio": "^5.4.4"
+  }
+}
