@@ -46,6 +46,9 @@ function check(name, passed, detail) {
   try {
     server = startServer(3101, false);
     await waitForHealth(3101);
+    let readyResponse = await request({ port: 3101, path: '/ready' });
+    let readyBody = JSON.parse(readyResponse.body);
+check('Runtime version is V4.2', readyResponse.status === 200 && readyBody.version === '4.2.0', `HTTP ${readyResponse.status}, version=${readyBody.version}`);
     let r = await request({ port: 3101, path: '/provider/voice/incoming', method: 'POST', headers: { 'Content-Type': 'application/x-www-form-urlencoded' }, body: 'CallSid=CA_TEST' });
     check('Missing backend credentials rejected', r.status === 503, `HTTP ${r.status}`);
     stopServer(server); await wait(250);

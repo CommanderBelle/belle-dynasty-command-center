@@ -6,6 +6,7 @@ const rateLimit = require('express-rate-limit');
 const twilio = require('twilio');
 const { createReplayStore } = require('./replay-store');
 const { createAuditLog } = require('./audit-log');
+const { version: APP_VERSION } = require('./package.json');
 
 const app = express();
 app.set('trust proxy', 1);
@@ -63,7 +64,7 @@ app.get('/ready', (req, res) => {
     const probe = '__READINESS_PROBE__';
     replayStore.checkAndRemember(probe, Date.now() - (10 * 60 * 1000));
     auditLog.write('readiness_probe', { outcome: 'ready', reason: 'security_dependencies_available', route: '/ready', callSid: probe });
-    return res.json({ ready: true, environment: APP_ENV, deploymentGate: 'CLOSED', liveProviderEnabled: false });
+    return res.json({ ready: true,version: APP_VERSION, environment: APP_ENV, deploymentGate: 'CLOSED', liveProviderEnabled: false });
   } catch (error) {
     return res.status(503).json({ ready: false, reason: 'security_dependency_unavailable', liveProviderEnabled: false });
   }
@@ -103,7 +104,7 @@ if (LIVE_PROVIDER_ENABLED) {
   process.exit(78);
 }
 const server = app.listen(PORT, () => {
-  console.log(`Belle V4.1 deployment candidate listening on port ${PORT}`);
+  console.log(`Belle V4.2 runtime integrity candidate listening on port ${PORT}`);
 });
 function gracefulShutdown(signal) {
   if (shuttingDown) return;

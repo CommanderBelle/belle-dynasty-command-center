@@ -1,8 +1,8 @@
 {
-  "name": "belle-dynasty-voice-bridge-v4-1",
-  "version": "4.1.0",
+  "name": "belle-dynasty-voice-bridge-v4-2",
+  "version": "4.2.0",
   "private": true,
-  "description": "Deployment environment candidate. Live provider remains disabled.",
+  "description": "Runtime integrity candidate. Live provider remains disabled.",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
